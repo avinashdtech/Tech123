@@ -1,0 +1,3 @@
+Change the directory to website-agent
+ and activate with below command
+.venv\Scripts\activate
